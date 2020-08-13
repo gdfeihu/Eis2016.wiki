@@ -1,5 +1,12 @@
 Welcome to the Eis2016 wiki!
 
+#### JS代码
+```javascript
+function test() {
+	console.log("Hello world!");
+}
+```
+
 # rr
 ## rre
 ### ddd
