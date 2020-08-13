@@ -1,4 +1,6 @@
-Welcome to the Eis2016 wiki! :tada: 👍 
+Welcome to the Eis2016 wiki! 
+
+First off, thank you for taking the time to contribute! :+1: :tada: 
 
 #### JS代码
 ```javascript
